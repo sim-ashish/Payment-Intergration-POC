@@ -1,0 +1,20 @@
+<!-- payments/templates/payments/pay.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Free UPI Payment</title>
+</head>
+<body>
+    <h2>Pay ₹{{ amount }}</h2>
+
+    <a href="{{ upi_link }}">
+        <button style="font-size:20px;">Pay with UPI</button>
+    </a>
+
+    <p>OR scan QR</p>
+
+    <img src="data:image/png;base64,{{ qr_code }}" width="250">
+
+    <p>After payment, contact admin or submit transaction ID.</p>
+</body>
+</html>
